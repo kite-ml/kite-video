@@ -79,3 +79,5 @@ HTML snapshot. The mp4 is disposable; the HTML is the master.
 - **Phrase alignment beats re-recording**: split a take at its silences and re-gap it so each
   phrase lands with its visual.
 - **Six review gates** run before showing anyone a cut — each one maps to a re-render we paid for.
+
+Made by [Kite](https://kiteml.com).
